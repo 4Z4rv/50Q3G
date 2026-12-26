@@ -1,8 +1,3 @@
-> [!IMPORTANT]
-> **iOS:** cần xem ở chế độ máy tính để nghe được âm thanh.
-
-## Danh sách game
-
 > [!NOTE]
 > **はみはみ堂 (Hamihamido)**
 > - https://w7lio.github.io/qAD5ovz/I_Got_an_Insemination_App
